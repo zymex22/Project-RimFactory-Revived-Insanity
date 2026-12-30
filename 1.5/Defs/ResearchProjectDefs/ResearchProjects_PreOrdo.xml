@@ -5,7 +5,7 @@
     <label>Quantum computing</label>
     <techLevel>Spacer</techLevel>
     <baseCost>2000</baseCost>
-    <description>Learn how to create quantum computers to aid in research projects. This Special device need to be linked to your Hi-tech research bench in order to research further into theese insanity techs.</description>
+    <description>Learn how to create quantum computers to aid in research projects. This Special device need to be linked to your Hi-tech research bench in order to research further into these insanity techs.</description>
     <prerequisites>
       <li>PRF_CoreTierIV</li>
       <li>PaperclipProduction</li>

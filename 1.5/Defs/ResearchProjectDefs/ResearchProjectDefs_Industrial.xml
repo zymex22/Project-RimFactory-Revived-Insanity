@@ -4,7 +4,7 @@
   <ResearchProjectDef>
     <defName>PaperclipProduction</defName>
     <label>E=mc2 Equation</label>
-    <description>Learn full potential of Einstains e=mc squared equation. This will allow colonists to build a Energy Condenser that turns raw matter into small Energy Cubes(EMC)</description>
+    <description>Learn full potential of Einstein's e=mc squared equation. This will allow colonists to build a Energy Condenser that turns raw matter into small Energy Cubes(EMC)</description>
     <techLevel>Spacer</techLevel>
     <baseCost>1000</baseCost>
     <requiredResearchFacilities>
