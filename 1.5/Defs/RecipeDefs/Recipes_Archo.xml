@@ -403,6 +403,6 @@
 	</skillRequirements>
     <workSkill>Crafting</workSkill>
 	<recipeUsers><li>TableRoboticMachining</li></recipeUsers>
-	<researchPrerequisite>PRF_MagneticTape</researchPrerequisite>
+	<researchPrerequisite>PRFVanometrics</researchPrerequisite>
   </RecipeDef>
 </Defs>
